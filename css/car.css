@@ -1,0 +1,9 @@
+#main{
+    display: flex;
+margin: 20px;
+image-orientation: 20px;
+width: 20px;
+height: 20px;
+gap: 30px;
+border-image-width: 20px;
+}
